@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-11-30 |
-| **Last word** | I → me |
+| **Last posted** | 2026-12-02 |
+| **Last word** | he → him |
 | **Caption style** | Style A |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |

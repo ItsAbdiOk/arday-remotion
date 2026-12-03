@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-12-02 |
-| **Last word** | he → him |
-| **Caption style** | Style A |
+| **Last posted** | 2026-12-03 |
+| **Last word** | she → her |
+| **Caption style** | Style B |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |
 

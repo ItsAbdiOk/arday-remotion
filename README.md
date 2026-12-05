@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-12-04 |
-| **Last word** | we → us |
-| **Caption style** | Style A |
+| **Last posted** | 2026-12-05 |
+| **Last word** | they → them |
+| **Caption style** | Style B |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |
 

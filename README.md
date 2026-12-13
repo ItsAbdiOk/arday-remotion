@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-12-12 |
-| **Last word** | How much? (uncountable) |
-| **Caption style** | Style A |
+| **Last posted** | 2026-12-13 |
+| **Last word** | How many? (countable) |
+| **Caption style** | Style B |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |
 

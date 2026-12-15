@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-12-13 |
-| **Last word** | How many? (countable) |
+| **Last posted** | 2026-12-15 |
+| **Last word** | any eggs |
 | **Caption style** | Style B |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |

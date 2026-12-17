@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-12-16 |
-| **Last word** | a bottle of water |
-| **Caption style** | Style A |
+| **Last posted** | 2026-12-17 |
+| **Last word** | How much |
+| **Caption style** | Style B |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |
 

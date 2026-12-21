@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Last posted** | 2026-12-20 |
-| **Last word** | I don't have any rice. |
-| **Caption style** | Style A |
+| **Last posted** | 2026-12-21 |
+| **Last word** | I don't have some rice. |
+| **Caption style** | Style B |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |
 

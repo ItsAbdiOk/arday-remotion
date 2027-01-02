@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Last posted** | 2027-01-01 |
-| **Last word** | THANK YOU |
-| **Caption style** | Style B |
+| **Last posted** | 2027-01-02 |
+| **Last word** | PLEASE |
+| **Caption style** | Style A |
 | **Posts sent** | 6/6 (FB Feed, FB Story, FB Reel, IG Feed, IG Story, IG Reel) |
 | **Total posts to date** | 1 |
 
